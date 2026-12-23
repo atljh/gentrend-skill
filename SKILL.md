@@ -142,6 +142,8 @@ Other jobs differ only in the body:
 - enhance a video: `modelId: "enhance-video-reapi"`, `modeId: "enhance-standard"`, `video: $clip`, `resolution: "1080p"`, `style: "hd"`, and nothing else;
 - edit a photo: `modeId: "image-to-image"`, `images: [$photo]`, `prompt`, `resolution`, without `seconds`.
 
+Several photos reach the model in the order of `images`. Call them `@Image1`, `@Image2` and so on in the prompt, and a clip `@Video1`: "the person from @Image1 wears the dress from @Image2".
+
 Send only the parameters the mode lists. A picture is saved with the extension from its address, not as mp4.
 
 ## Wait for it
